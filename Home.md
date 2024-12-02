@@ -5,12 +5,12 @@
 
 [Running The Project Locally 🚀]()
 
-[Design 👨‍💻]()
+[Design 👨‍💻](https://github.com/Elilewis327/CS336FinalProject/wiki/Design)
 
-[Components ♽]()
+[Components ♽](https://github.com/Elilewis327/CS336FinalProject/wiki/Components)
 
 [Database Schema 🗒️](https://github.com/Elilewis327/CS336FinalProject/wiki/Database-Schema)
 
-[Responsibilities 🙋🙋‍♂️]()
+[Responsibilities 🙋🙋‍♂️](https://github.com/Elilewis327/CS336FinalProject/wiki/Responsibilities)
 
 
