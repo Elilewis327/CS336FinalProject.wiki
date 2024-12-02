@@ -8,7 +8,7 @@
 
 [Components]()
 
-[Database Schema 🗒️]()
+[Database Schema 🗒️](https://github.com/Elilewis327/CS336FinalProject/wiki/Database-Schema)
 
 [Responsibilities]()
 
