@@ -17,4 +17,4 @@ The final schema should be something like this:
   - `timestamp`: `timestamp`  
   - `sender`: `reference -> Users`  
   - `message`: `string`  
-  - many chats per document
+- many chats per document
