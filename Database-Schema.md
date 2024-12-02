@@ -1,16 +1,16 @@
-## Schema
+# Schema
 The final schema should be something like this:
 
 
-# Collections
+## Collections
 
-## Users
+### Users
 **Document:** Auto Generate  
 - `creation_time`: `timestamp`  
 - `username`: `string`  
 - `auth_info`: `idk`  
 
-## FinalProjectChats
+### FinalProjectChats
 **Document:** Auto Generate  
 - `chat_room_name`: `string`  
 - `chats`: `map`  
