@@ -5,7 +5,7 @@ The final schema should be something like this:
 ## Collections
 
 ### Users
-**username:**
+**Document:** username
 - `timestamp`: `timestamp`  
 - `username`: `string`  
 - `auth_info`: `idk` 
@@ -16,3 +16,4 @@ The final schema should be something like this:
 - `name`: `string`  
 - `timestamp`: `timestamp`
 - `users`: `reference[]`
+
