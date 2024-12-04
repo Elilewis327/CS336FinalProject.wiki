@@ -16,4 +16,9 @@ The final schema should be something like this:
 - `name`: `string`  
 - `timestamp`: `timestamp`
 - `users`: `reference[]`
+    **Sub Collection**
+      **Document:** Auto Generate  
+      - `message`: `string`  
+      - `timestamp`: `timestamp`
+      - `sender`: `reference`
 
