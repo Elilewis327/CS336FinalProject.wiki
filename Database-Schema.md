@@ -20,6 +20,7 @@ The final schema should be something like this:
     **Sub Collection**
 
       **Document:** Auto Generate  
+
       - `message`: `string`  
       - `timestamp`: `timestamp`
       - `sender`: `reference`
